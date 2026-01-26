@@ -1,1 +1,24 @@
 @import "tailwindcss";
+
+@theme {
+  --color-primary: #8b5cf6;
+  --color-primary-glow: rgba(139, 92, 246, 0.4);
+  --color-bg: #0f172a;
+  --color-card-bg: rgba(30, 41, 59, 0.7);
+  --color-text-dim: #94a3b8;
+  --color-danger: #f43f5e;
+
+  --animate-blob: move 20s infinite alternate cubic-bezier(0.4, 0, 0.2, 1);
+  --animate-spin-slow: spin 3s linear infinite;
+
+  @keyframes move {
+    from { transform: translate(0, 0) scale(1); }
+    to { transform: translate(50px, 100px) scale(1.1); }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-slate-50 font-sans;
+  }
+}
